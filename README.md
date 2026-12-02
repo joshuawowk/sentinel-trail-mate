@@ -1,5 +1,11 @@
 # 🗺️ Trail Mate
 
+> **This Sentinel fork is retired (2026-12-02).** It is frozen and will be archived: no further
+> releases and no upstream syncs. Navigation for the Sentinel Tab5 is being built into MeshCore
+> Messenger for Tab5 instead. The releases `v1.2.5-sentinel.1` and `v1.2.5-sentinel.2` stay
+> available under Trail Mate's own licences. For Trail Mate itself, use the upstream project,
+> [vicliu624/trail-mate](https://github.com/vicliu624/trail-mate).
+
 <p align="center">
   <a href="https://github.com/vicliu624/trail-mate/stargazers"><img src="https://img.shields.io/github/stars/vicliu624/trail-mate?style=flat-square&amp;label=stars&amp;color=4285f4" alt="GitHub stars" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Multiple%20licenses-orange?style=flat-square" alt="License: Multiple licenses" /></a>
